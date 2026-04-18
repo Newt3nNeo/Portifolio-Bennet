@@ -1,0 +1,160 @@
+﻿
+> temp-app@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.2 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : Error: Cannot 
+apply unknown utility 
+class `bg-white/5`. Are 
+you using CSS modules or 
+similar and missing 
+`@reference`? https://tail
+windcss.com/docs/functions
+-and-directives#reference-
+directive
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (E  
+  rror: Cannot a...renc   
+ e-directive:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+    [2m[at 
+onInvalidCandidate (D:\Pyt
+honProjects\Portifolio\nod
+e_modules\tailwindcss\dist
+\lib.js:21:1314)][0m
+    [2m[at Ee (D:\PythonP
+rojects\Portifolio\node_mo
+dules\tailwindcss\dist\lib
+.js:16:37066)][0m
+    [2m[at D:\PythonProje
+cts\Portifolio\node_module
+s\tailwindcss\dist\lib.js:
+21:355][0m
+    [2m[at _r (D:\PythonP
+rojects\Portifolio\node_mo
+dules\tailwindcss\dist\lib
+.js:3:1733)][0m
+    [2m[at I (D:\PythonPr
+ojects\Portifolio\node_mod
+ules\tailwindcss\dist\lib.
+js:3:1377)][0m
+    [2m[at Te (D:\PythonP
+rojects\Portifolio\node_mo
+dules\tailwindcss\dist\lib
+.js:21:172)][0m
+    [2m[at mn (D:\PythonP
+rojects\Portifolio\node_mo
+dules\tailwindcss\dist\lib
+.js:38:294)][0m
+    [2m[at process.proces
+sTicksAndRejections (node:
+internal/process/task_queu
+es:105:5)][0m
+    [2m[at async gn (D:\P
+ythonProjects\Portifolio\n
+ode_modules\tailwindcss\di
+st\lib.js:38:631)][0m
+    [2m[at async Xr (D:\P
+ythonProjects\Portifolio\n
+ode_modules\@tailwindcss\n
+ode\dist\index.js:10:3416)
+][0m
+
+> Build error occurred
+Error: Turbopack build 
+failed with 1 errors:
+./src/app/globals.css
+Error evaluating Node.js 
+code
+CssSyntaxError: 
+tailwindcss: D:\PythonProj
+ects\Portifolio\src\app\gl
+obals.css:1:1: Cannot 
+apply unknown utility 
+class `bg-white/5`. Are 
+you using CSS modules or 
+similar and missing 
+`@reference`? https://tail
+windcss.com/docs/functions
+-and-directives#reference-
+directive
+    at Input.error (node_m
+odules/postcss/lib/input.j
+s:135:16) [D:\PythonProjec
+ts\Portifolio\.next\build\
+chunks\node_modules_13sb.p
+x._.js:4651:22]
+    at error (node_modules
+/postcss/lib/node.js:146:3
+2) [D:\PythonProjects\Port
+ifolio\.next\build\chunks\
+node_modules_13sb.px._.js:
+928:38]
+    [at Object.Once (D:\Py
+thonProjects\Portifolio\no
+de_modules\@tailwindcss\po
+stcss\dist\index.js:10:691
+3)]
+    [at process.processTic
+ksAndRejections (node:inte
+rnal/process/task_queues:1
+05:5)]
+    at async 
+LazyResult.runAsync (node_
+modules/postcss/lib/lazy-r
+esult.js:293:11) [D:\Pytho
+nProjects\Portifolio\.next
+\build\chunks\node_modules
+_13sb.px._.js:6214:21]
+    at async transform (tu
+rbopack:///[turbopack-node
+]/transforms/postcss.ts:70
+:34) [D:\PythonProjects\Po
+rtifolio\.next\build\chunk
+s\[root-of-the-server]__0d
+-m0h0._.js:146:36]
+    at async run (turbopac
+k:///[turbopack-node]/chil
+d_process/evaluate.ts:89:2
+3) [D:\PythonProjects\Port
+ifolio\.next\build\chunks\
+[root-of-the-server]__0ubb
+tyl._.js:443:31]
+
+Import trace:
+  Client Component 
+Browser:
+    ./src/app/globals.css 
+[Client Component Browser]
+    ./src/app/layout.tsx 
+[Server Component]
+
+
+    at async transform (tu
+rbopack:///[turbopack-node
+]/transforms/postcss.ts:70
+:34) [D:\PythonProjects\Po
+rtifolio\.next\build\chunk
+s\[root-of-the-server]__0d
+-m0h0._.js:146:36])
+    at async run (turbopac
+k:///[turbopack-node]/chil
+d_process/evaluate.ts:89:2
+3) [D:\PythonProjects\Port
+ifolio\.next\build\chunks\
+[root-of-the-server]__0ubb
+tyl._.js:443:31])
