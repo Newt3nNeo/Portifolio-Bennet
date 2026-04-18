@@ -19,7 +19,12 @@ export default function SecretPage() {
         <p className="text-gray-400 mb-8 text-sm">
           You have successfully accessed the hidden file.
         </p>
+        <div>
+          <p className="text-green-400 font-mono text-lg">
+            Discord UserName : <span className="text-white">newt3n_neo</span>
+          </p>
+        </div>
       </div>
     </div>
   );
-}
+} 
